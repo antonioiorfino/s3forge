@@ -7,6 +7,16 @@ and this project adheres to Semantic Versioning (https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- End-to-end interoperability tests that drive S3Forge through the AWS CLI
+  (`AwsCliInteropTest`), covering `mb`, `rb`, `cp` (upload, download, stdout,
+  stdin), `ls` (root and prefix), `rm`, `sync`, and multipart uploads above
+  the CLI's 8 MB threshold. The suite is skipped when `aws` is not on the
+  PATH (#8).
+- CI installs AWS CLI v2 before running the test suite, so the
+  interoperability tests run on GitHub Actions (#8).
+
 ## [0.2.0] - 2026-09-13
 
 ### Added
