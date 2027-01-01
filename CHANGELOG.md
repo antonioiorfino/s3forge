@@ -7,6 +7,8 @@ and this project adheres to Semantic Versioning (https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-01-01
+
 ### Added
 
 - End-to-end interoperability tests that drive S3Forge through the AWS CLI
@@ -65,5 +67,7 @@ and this project adheres to Semantic Versioning (https://semver.org/).
   `ObjectSize` is explicitly requested via `x-amz-object-attributes`. The
   S3Forge server returns the correct XML; the issue is purely client-side.
 
-[Unreleased]: https://github.com/antonioiorfino/s3forge/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/antonioiorfino/s3forge/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/antonioiorfino/s3forge/releases/tag/v0.3.0
+[0.2.0]: https://github.com/antonioiorfino/s3forge/releases/tag/v0.2.0
 [0.1.0]: https://github.com/antonioiorfino/s3forge/releases/tag/v0.1.0
