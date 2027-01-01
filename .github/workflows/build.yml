@@ -23,6 +23,12 @@ jobs:
           java-version: '25'
           cache: maven
 
+      - name: Install AWS CLI
+        run: |
+          curl -fsSL https://awscli.amazonaws.com/v2/install.sh | bash
+          echo "$HOME/.local/bin" >> $GITHUB_PATH
+          aws --version
+
       - name: Build and test with coverage
         run: mvn -B clean verify
 
